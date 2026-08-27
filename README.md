@@ -1,5 +1,7 @@
 # Playwright Test Framework — UI, Checkout Calculations & REST API
 
+![E2E Tests](https://github.com/alexgeha/playwright-ecommerce-framework/actions/workflows/e2e.yml/badge.svg)
+
 A TypeScript test framework built with Playwright, covering a public e-commerce
 storefront ([SauceDemo](https://www.saucedemo.com)) and a public REST API
 ([restful-booker](https://restful-booker.herokuapp.com)).
